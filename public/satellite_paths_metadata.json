@@ -49,7 +49,6 @@
     "ICEYE-X41",
     "ICEYE-X42",
     "ICEYE-X43",
-    "ICEYE-X44",
     "ICEYE-X45",
     "ICEYE-X47",
     "ICEYE-X49",
@@ -125,12 +124,12 @@
     "open"
   ],
   "spatial_resolution_ranges": [
-    "medium",
     "high",
-    "low"
+    "low",
+    "medium"
   ],
-  "minTime": "2026-11-29T02:11:33.084738+00:00",
-  "maxTime": "2026-12-01T02:11:33.084738+00:00",
-  "lastUpdated": "2026-11-29T02:12:46.330249+00:00",
+  "minTime": "2026-11-30T02:12:08.879176+00:00",
+  "maxTime": "2026-12-02T02:12:08.879176+00:00",
+  "lastUpdated": "2026-11-30T02:14:22.575023+00:00",
   "tilesUrl": "/tiles/{z}/{x}/{y}.pbf"
 }
