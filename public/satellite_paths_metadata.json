@@ -28,7 +28,6 @@
     "FLOCK 4Q-13",
     "FLOCK 4Q-16",
     "FLOCK 4Q-2",
-    "FLOCK 4Q-28",
     "FLOCK 4Q-4",
     "FLOCK 4Q-9",
     "GEOEYE 1",
@@ -122,12 +121,12 @@
     "open"
   ],
   "spatial_resolution_ranges": [
+    "medium",
     "high",
-    "low",
-    "medium"
+    "low"
   ],
-  "minTime": "2026-12-15T02:12:31.248996+00:00",
-  "maxTime": "2026-12-17T02:12:31.248996+00:00",
-  "lastUpdated": "2026-12-15T02:14:05.114670+00:00",
+  "minTime": "2026-12-16T02:09:03.786195+00:00",
+  "maxTime": "2026-12-18T02:09:03.786195+00:00",
+  "lastUpdated": "2026-12-16T02:10:29.286503+00:00",
   "tilesUrl": "/tiles/{z}/{x}/{y}.pbf"
 }
